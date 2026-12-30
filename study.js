@@ -222,7 +222,7 @@ function upload() {
     <li>Open the upload folder in a <b>private (incognito) browser window</b>, so that the upload is not linked to your Microsoft account:
       ${link(cfg.upload_url, 'McGill OneDrive upload link')} (right-click the link to open it in a private window, or copy it).
       <br><button id="copy" class="plain">Copy upload link</button> <button id="copycode" class="plain">Copy session code</button>
-      <br>Choose the file. In the name fields, type your session code (not your name). Click Upload.</li>
+      <br>Choose the file. The page asks for a first name and a last name: type your session code in both (not your name). Click Upload.</li>
     <li>You are done. The page has removed the saved progress from this browser; you may delete the result file from your computer. You may now
       close this page.</li></ol>`);
   const { playing, ratio, schedule_row, ...data } = S;              // the file holds only what the consent page lists
